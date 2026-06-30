@@ -1,0 +1,141 @@
+[{
+  "_id": {
+    "$oid": "608c27f3e165f6137f02b549"
+  },
+  "name": "Four cheese",
+  "price": 799,
+  "size": "Medium",
+  "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:53:23.393Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:53:23.393Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c280ce165f6137f02b54a"
+  },
+  "name": "Chicken mushroom",
+  "price": 699,
+  "size": "Small",
+  "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:53:48.741Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:53:48.741Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c2878e165f6137f02b54b"
+  },
+  "name": "Margarita",
+  "price": 699,
+  "size": "Medium",
+  "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:55:36.364Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:55:36.364Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c288ae165f6137f02b54c"
+  },
+  "name": "Carbonara",
+  "price": 999,
+  "size": "Large",
+  "image": "https://images.unsplash.com/photo-1548369937-47519962c11a?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:55:54.276Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:55:54.276Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c2899e165f6137f02b54d"
+  },
+  "name": "Mix BBQ",
+  "price": 1299,
+  "size": "Large",
+  "image": "https://images.unsplash.com/photo-1528137871618-79d2761e3fd5?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:56:09.573Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:56:09.573Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c28b3e165f6137f02b54e"
+  },
+  "name": "Mushroom",
+  "price": 499,
+  "size": "Small",
+  "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:56:35.142Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:56:35.142Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c28d0e165f6137f02b54f"
+  },
+  "name": "Double peperoni",
+  "price": 1399,
+  "size": "Large",
+  "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:57:04.665Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:57:04.665Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c28e8e165f6137f02b550"
+  },
+  "name": "Chicken premier",
+  "price": 899,
+  "size": "Medium",
+  "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:57:28.319Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:57:28.319Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c2904e165f6137f02b551"
+  },
+  "name": "Caramel pineapple",
+  "price": 799,
+  "size": "Small",
+  "image": "https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:57:56.632Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:57:56.632Z"
+  }
+},{
+  "_id": {
+    "$oid": "608c2960e165f6137f02b552"
+  },
+  "name": "Havana special",
+  "price": 599,
+  "size": "Small",
+  "image": "https://images.unsplash.com/photo-1590947132387-155cc02f3212?w=270&h=270&fit=crop",
+  "createdAt": {
+    "$date": "2021-04-30T15:59:28.146Z"
+  },
+  "updatedAt": {
+    "$date": "2021-04-30T15:59:28.146Z"
+  }
+}]
