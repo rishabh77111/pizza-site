@@ -1,46 +1,77 @@
-import { useEffect, useState} from "react";  //useParams --> url se id lene k liye
-import {useParams,useNavigate} from 'react-router-dom'
+import { useContext, useEffect, useState } from "react";
+import { useParams, useNavigate } from "react-router-dom";
+import { CartContext } from "./CartContext";
 
-const SingleProduct=()=> {
-    // const [product,setProduct]=useState({});   //local state k liye product
-     const params=useParams(); //url se id lene k liye
-     //console.log(params);
+const SingleProduct = () => {
+  const params = useParams();
+  const history = useNavigate();
 
-    const [product, setProduct] = useState(null);
-    //const [loading, setLoading] = useState(true);
+  const { cart, setCart } = useContext(CartContext);
 
-    const history=useNavigate();
+  const [product, setProduct] = useState(null);
 
-    useEffect(() => {
+  useEffect(() => {
     fetch("/products.json")
-    .then((res) => res.json())
-    .then((data) => {
-      const found = data.find(
-        (p) => p._id.$oid === params._id
-      );
+      .then((res) => res.json())
+      .then((data) => {
+        const found = data.find(
+          (p) => p._id.$oid === params._id
+        );
 
-      setProduct(found || null);
-     // setLoading(false);
-    });
-    }, [params._id]);
+        setProduct(found || null);
+      });
+  }, [params._id]);
 
-//if (loading) return <div>Loading...</div>;
-if (!product) return <div>Product not found</div>;
+  if (!product) return <div>Product not found</div>;
+
+  const handleAddToCart = () => {
+    let _cart = { ...cart };
+
+    if (!_cart.items) {
+      _cart.items = {};
+      _cart.totalItems = 0;
+    }
+
+    if (_cart.items[product._id.$oid]) {
+      _cart.items[product._id.$oid]++;
+    } else {
+      _cart.items[product._id.$oid] = 1;
+    }
+
+    _cart.totalItems++;
+
+    setCart(_cart);
+  };
 
   return (
     <div className="container mx-auto mt-12">
-        <button className="mb-12 font-bold" onClick={()=>{history(-1)}}>Back</button>
-        <div className="flex ">
-            <img src={product.image} alt={product.name} />
-            <div className="ml-16">
-                <h1 className="text-xl font-bold">{product.name}</h1>
-                <div className="text-md">small</div>
-                <div className="font-bold mt-2"></div>
-                <button className="bg-yellow-500 py-1 px-8 rounded-full mt-4 font-bold">Add to cart</button>
-            </div>
+      <button
+        className="mb-12 font-bold"
+        onClick={() => history(-1)}
+      >
+        Back
+      </button>
+
+      <div className="flex">
+        <img src={product.image} alt={product.name} />
+
+        <div className="ml-16">
+          <h1 className="text-xl font-bold">
+            {product.name}
+          </h1>
+
+          <div className="text-md">₹ {product.price}</div>
+
+          <button
+            onClick={handleAddToCart}
+            className="bg-yellow-500 py-2 px-8 rounded-full mt-4 font-bold"
+          >
+            Add to Cart
+          </button>
         </div>
+      </div>
     </div>
-  )
-}
+  );
+};
 
 export default SingleProduct;

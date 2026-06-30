@@ -87,7 +87,7 @@ const Cart=()=> {
           {
             products.map((product)=>{
                   return (
-                    <li className='mb-12'>
+                    <li key={product._id.$oid} className="mb-12">
               <div className='flex items-center justify-between'>
 
                 <div className='flex items-center'>
@@ -120,7 +120,7 @@ const Cart=()=> {
         </div>
 
         <div className='text-right mt-6' >
-              <button onClick={handleOrderNow()} className='bg-yellow-500 px-4 py-2 rounded-full leading-none'>Order Now</button>
+              <button onClick={handleOrderNow} className='bg-yellow-500 px-4 py-2 rounded-full leading-none'>Order Now</button>
         </div>
     </div>
     :
